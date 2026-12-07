@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DemilVim — Neovide for Android | On-device Neovim GUI</title>
-  <meta name="description" content="DemilVim is Neovide for Android: an on-device Neovim GUI with a Termux runtime, LazyVim config, and touch-first controls. Download the ARM64 APK.">
+  <title>DemilVim — Neovide on your phone | Android Neovim GUI</title>
+  <meta name="description" content="DemilVim brings Neovide to your phone. On-device Neovim GUI for Android with Termux runtime, LazyVim config, and touch-first controls. Download the ARM64 APK.">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#1e1e2e">
+  <meta name="theme-color" content="#2d3a1e">
   <link rel="canonical" href="https://ichikaren644-art.github.io/DemilVim-site/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DemilVim">
-  <meta property="og:title" content="DemilVim — Neovide for Android">
-  <meta property="og:description" content="On-device Neovim GUI for Android with Termux runtime, LazyVim config, and touch-first controls. Download the ARM64 APK.">
+  <meta property="og:title" content="DemilVim — Neovide on your phone">
+  <meta property="og:description" content="Neovide on your phone. On-device Neovim GUI for Android with Termux runtime, LazyVim config, and touch-first controls. Download the ARM64 APK.">
   <meta property="og:url" content="https://ichikaren644-art.github.io/DemilVim-site/">
   <meta property="og:image" content="https://ichikaren644-art.github.io/DemilVim-site/images/og-demilvim.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="DemilVim — Neovide for Android">
+  <meta property="og:image:alt" content="DemilVim — Neovide on your phone">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DemilVim — Neovide for Android">
-  <meta name="twitter:description" content="On-device Neovim GUI for Android with Termux runtime, LazyVim config, and touch-first controls.">
+  <meta name="twitter:title" content="DemilVim — Neovide on your phone">
+  <meta name="twitter:description" content="Neovide on your phone. On-device Neovim GUI for Android with Termux runtime, LazyVim config, and touch-first controls.">
   <meta name="twitter:image" content="https://ichikaren644-art.github.io/DemilVim-site/images/og-demilvim.png">
-  <link rel="icon" href="./images/icon.png" type="image/png">
+  <link rel="icon" href="./images/demilvim-icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
@@ -31,7 +31,7 @@
   <div class="bg-grid" aria-hidden="true"></div>
   <header class="site-header">
     <a class="brand" href="./" aria-label="DemilVim home">
-      <span class="brand-mark" aria-hidden="true">DV</span>
+      <img class="brand-icon" src="./images/demilvim-icon.png" alt="" width="38" height="38" aria-hidden="true">
       <span class="brand-name">DemilVim</span>
     </a>
     <nav class="nav">
@@ -45,9 +45,9 @@
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">Neovide for Android &middot; open source</p>
-        <h1>Neovim, <span class="accent">on your phone.</span></h1>
-        <p class="lede">DemilVim is an Android port of <a href="https://github.com/neovide/neovide" target="_blank" rel="noopener">Neovide</a> that connects to a Termux-hosted Neovim server. Touch-first controls, a bundled LazyVim config, and on-device editing &mdash; no cloud required.</p>
+        <p class="eyebrow">DemilVim &middot; open source</p>
+        <h1>Neovide, <span class="accent">on your phone.</span></h1>
+        <p class="lede">DemilVim brings <a href="https://github.com/neovide/neovide" target="_blank" rel="noopener">Neovide</a> to Android &mdash; a real Neovim GUI that connects to a Termux-hosted Neovim server. Touch-first controls, a bundled LazyVim config, and on-device editing. No cloud required.</p>
         <div class="cta-row">
           <a class="btn btn-primary" id="download-btn" href="https://github.com/ichikaren644-art/DemilVim/releases/download/v0.2.4/DemilVim-v0.2.4-arm64.apk">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M5 17v1a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
@@ -64,7 +64,13 @@
             <span class="dot"></span><span class="dot"></span><span class="dot"></span>
             <span class="device-title">DemilVim</span>
           </div>
-          <img src="./images/hero-1.png" alt="DemilVim running on Android showing the Neovim GUI with file tree and code" class="hero-shot" width="1080" height="2400" loading="eager" fetchpriority="high">
+          <div class="hero-shot-wrap">
+            <img src="./images/demilvim-icon.png" alt="DemilVim app icon" class="hero-icon" width="512" height="512" loading="eager" fetchpriority="high">
+            <div class="hero-shot-caption">
+              <span class="hero-shot-title">DemilVim</span>
+              <span class="hero-shot-sub">Neovide on your phone</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -148,10 +154,10 @@
       <div class="section-head">
         <p class="eyebrow">Preview</p>
         <h2>What it looks like</h2>
-        <p class="section-lede">DemilVim brings a Neovide-style GUI to Android, connected to your Termux Neovim.</p>
+        <p class="section-lede">Neovide on your phone — a real Neovim GUI on Android, connected to your Termux Neovim.</p>
       </div>
       <div class="preview-card">
-        <img src="./images/demilvim-banner.png" alt="DemilVim banner — Neovide for Android" class="preview-img" width="1200" height="400" loading="lazy">
+        <img src="./images/demilvim-banner.png" alt="DemilVim banner — Neovide on your phone" class="preview-img" width="1200" height="400" loading="lazy">
         <p class="small muted preview-caption">Project banner from the <a href="https://github.com/ichikaren644-art/DemilVim" target="_blank" rel="noopener">DemilVim repo</a>. For device screenshots and the latest UI, see the <a href="https://github.com/ichikaren644-art/DemilVim#readme" target="_blank" rel="noopener">README</a>.</p>
       </div>
     </section>
