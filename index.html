@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DemilVim — Neovide for Android | On-device Neovim GUI</title>
+  <meta name="description" content="DemilVim is Neovide for Android: an on-device Neovim GUI with a Termux runtime, LazyVim config, and touch-first controls. Download the ARM64 APK.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#1e1e2e">
+  <link rel="canonical" href="https://ichikaren644-art.github.io/DemilVim-site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DemilVim">
+  <meta property="og:title" content="DemilVim — Neovide for Android">
+  <meta property="og:description" content="On-device Neovim GUI for Android with Termux runtime, LazyVim config, and touch-first controls. Download the ARM64 APK.">
+  <meta property="og:url" content="https://ichikaren644-art.github.io/DemilVim-site/">
+  <meta property="og:image" content="https://ichikaren644-art.github.io/DemilVim-site/images/og-demilvim.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DemilVim — Neovide for Android">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DemilVim — Neovide for Android">
+  <meta name="twitter:description" content="On-device Neovim GUI for Android with Termux runtime, LazyVim config, and touch-first controls.">
+  <meta name="twitter:image" content="https://ichikaren644-art.github.io/DemilVim-site/images/og-demilvim.png">
+  <link rel="icon" href="./images/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="DemilVim home">
+      <span class="brand-mark" aria-hidden="true">DV</span>
+      <span class="brand-name">DemilVim</span>
+    </a>
+    <nav class="nav">
+      <a href="#install">Install</a>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="https://github.com/ichikaren644-art/DemilVim" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Neovide for Android &middot; open source</p>
+        <h1>Neovim, <span class="accent">on your phone.</span></h1>
+        <p class="lede">DemilVim is an Android port of <a href="https://github.com/neovide/neovide" target="_blank" rel="noopener">Neovide</a> that connects to a Termux-hosted Neovim server. Touch-first controls, a bundled LazyVim config, and on-device editing &mdash; no cloud required.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" id="download-btn" href="https://github.com/ichikaren644-art/DemilVim/releases/download/v0.2.4/DemilVim-v0.2.4-arm64.apk">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M5 17v1a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <span>Download APK</span>
+            <span class="btn-meta">v0.2.4 · ARM64</span>
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/ichikaren644-art/DemilVim" target="_blank" rel="noopener">View source</a>
+        </div>
+        <p class="hero-note">Android 8+ (min SDK 28) &middot; ARM64 &middot; requires <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener">Termux</a> for the Neovim runtime. <a class="muted-link" href="https://github.com/ichikaren644-art/DemilVim/releases/tag/v0.2.4" target="_blank" rel="noopener">Release notes &amp; SHA256</a></p>
+      </div>
+      <div class="hero-visual">
+        <div class="device-frame">
+          <div class="device-topbar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="device-title">DemilVim</span>
+          </div>
+          <img src="./images/hero-1.png" alt="DemilVim running on Android showing the Neovim GUI with file tree and code" class="hero-shot" width="1080" height="2400" loading="eager" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Key facts">
+      <div class="trust-item"><span class="trust-k">Based on</span><span class="trust-v">Neovide 0.17.4</span></div>
+      <div class="trust-item"><span class="trust-k">Runtime</span><span class="trust-v">Termux + Neovim</span></div>
+      <div class="trust-item"><span class="trust-k">License</span><span class="trust-v">MIT (Neovide upstream)</span></div>
+      <div class="trust-item"><span class="trust-k">Package</span><span class="trust-v mono">dev.neovide.mvp</span></div>
+    </section>
+    <section class="section" id="install">
+      <div class="section-head">
+        <p class="eyebrow">Install</p>
+        <h2>Get running in 3 steps</h2>
+        <p class="section-lede">DemilVim is the GUI. Termux runs the Neovim server it connects to.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">1</div>
+          <h3>Install Termux</h3>
+          <p>Install <a href="https://github.com/termux/termux-app/releases" target="_blank" rel="noopener">Termux</a> (the Android app that hosts the Neovim runtime). F-Droid/official Termux builds are recommended.</p>
+        </article>
+        <article class="step">
+          <div class="step-num">2</div>
+          <h3>Download DemilVim</h3>
+          <p>Download the ARM64 APK and install it. Android will ask you to confirm the sideloaded install.</p>
+          <p class="step-links">
+            <a class="inline-dl" href="https://github.com/ichikaren644-art/DemilVim/releases/download/v0.2.4/DemilVim-v0.2.4-arm64.apk">DemilVim-v0.2.4-arm64.apk</a>
+            <span class="sep">·</span>
+            <a class="muted-link" href="https://github.com/ichikaren644-art/DemilVim/releases/download/v0.2.4/DemilVim-v0.2.4-SHA256SUMS">SHA256SUMS</a>
+          </p>
+        </article>
+        <article class="step">
+          <div class="step-num">3</div>
+          <h3>Set up the Termux server</h3>
+          <p>Paste this once in Termux (pinned to a known commit for a stable install):</p>
+          <pre class="code-block"><code>curl -fsSL https://raw.githubusercontent.com/ichikaren644-art/DemilVim/f7b3f67dbd4242e74f90e1b057a06c6d00ffb179/tools/enable-demilvim-autostart.sh | bash</code></pre>
+          <p class="small muted">Pinned install uses a fixed, reviewed commit (safer than a moving "latest" script). After it runs, open DemilVim — it connects to the local Neovim server at <span class="mono">127.0.0.1:7777</span>.</p>
+        </article>
+      </div>
+      <div class="note-box">
+        <strong>Verify the download (optional):</strong>
+        <span class="mono small">sha256sum -c DemilVim-v0.2.4-SHA256SUMS</span>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head">
+        <p class="eyebrow">Features</p>
+        <h2>Built for real editing on Android</h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Neovide on Android</h3>
+          <p>An Android derivative of Neovide (based on Neovide 0.17.4) — a real Neovim GUI, not a terminal emulator wrapper.</p>
+        </div>
+        <div class="feature">
+          <h3>Termux runtime</h3>
+          <p>Connects over msgpack RPC to a Neovim server hosted in Termux, keeping the editor runtime on-device and under your control.</p>
+        </div>
+        <div class="feature">
+          <h3>Touch + keyboard</h3>
+          <p>Touch-first editor controls, virtual keyboard support, and physical keyboard hotplug.</p>
+        </div>
+        <div class="feature">
+          <h3>LazyVim config</h3>
+          <p>Bundled offline LazyVim-based config with Catppuccin Mocha default and persisted Android appearance settings.</p>
+        </div>
+        <div class="feature">
+          <h3>Nerd Font bundled</h3>
+          <p>JetBrainsMono Nerd Font (regular/bold/italic/bold-italic) bundled so icons and box drawing render correctly.</p>
+        </div>
+        <div class="feature">
+          <h3>Open source</h3>
+          <p>Source on GitHub. Built on the Neovide/Neovim ecosystem. See the repo for license and upstream credits.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="section-head">
+        <p class="eyebrow">Preview</p>
+        <h2>What it looks like</h2>
+        <p class="section-lede">DemilVim brings a Neovide-style GUI to Android, connected to your Termux Neovim.</p>
+      </div>
+      <div class="preview-card">
+        <img src="./images/og-demilvim.png" alt="DemilVim — Neovide for Android preview graphic" class="preview-img" width="1200" height="630" loading="lazy">
+        <p class="small muted preview-caption">Preview graphic. For real device screenshots and the latest UI, see the <a href="https://github.com/ichikaren644-art/DemilVim#readme" target="_blank" rel="noopener">project README</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-compact" id="details">
+      <div class="section-head">
+        <p class="eyebrow">Details</p>
+        <h2>Requirements &amp; safety</h2>
+      </div>
+      <div class="details-grid">
+        <div class="detail">
+          <h3>Requirements</h3>
+          <ul class="checklist">
+            <li><span class="k">Device</span><span>ARM64 (aarch64) Android</span></li>
+            <li><span class="k">Android</span><span>min SDK 28 (Android 9+). Newer versions recommended; not every device is tested.</span></li>
+            <li><span class="k">Runtime</span><span><a href="https://github.com/termux/termux-app" target="_blank" rel="noopener">Termux</a> + Neovim (server at <span class="mono">127.0.0.1:7777</span>)</span></li>
+            <li><span class="k">Package</span><span class="mono">dev.neovide.mvp</span></li>
+          </ul>
+        </div>
+        <div class="detail">
+          <h3>Safety &amp; openness</h3>
+          <ul class="checklist">
+            <li><span class="k">Source</span><span><a href="https://github.com/ichikaren644-art/DemilVim" target="_blank" rel="noopener">github.com/ichikaren644-art/DemilVim</a></span></li>
+            <li><span class="k">Upstream</span><span>Based on <a href="https://github.com/neovide/neovide" target="_blank" rel="noopener">Neovide</a> (GUI for <a href="https://github.com/neovim/neovim" target="_blank" rel="noopener">Neovim</a>). Not a fork of Neovim core.</span></li>
+            <li><span class="k">Verify</span><span>SHA256SUMS provided with each release.</span></li>
+            <li><span class="k">Network</span><span>The GUI connects to a local Termux Neovim server on your device.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="final-cta-inner">
+        <div>
+          <h2>Ready to try DemilVim?</h2>
+          <p class="muted">Download the APK, install Termux, and run the setup script.</p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/ichikaren644-art/DemilVim/releases/download/v0.2.4/DemilVim-v0.2.4-arm64.apk">
+          <span>Download APK</span>
+          <span class="btn-meta">v0.2.4 · ARM64</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="brand-name">DemilVim</span>
+      <span class="muted small">Neovide for Android. Open source.</span>
+    </div>
+    <div class="footer-right small">
+      <a href="https://github.com/ichikaren644-art/DemilVim" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/ichikaren644-art/DemilVim/releases/tag/v0.2.4" target="_blank" rel="noopener">v0.2.4 release</a>
+      <a href="https://github.com/neovide/neovide" target="_blank" rel="noopener">Neovide upstream</a>
+    </div>
+  </footer>
+  <noscript>
+    <style>.bg-grid{display:none}</style>
+    <p style="padding:12px 16px;color:#cdd6f4;background:#181825;border-top:1px solid #313244;">JavaScript is not required. Download: <a href="https://github.com/ichikaren644-art/DemilVim/releases/download/v0.2.4/DemilVim-v0.2.4-arm64.apk">DemilVim-v0.2.4-arm64.apk</a> (ARM64) — <a href="https://github.com/ichikaren644-art/DemilVim/releases/tag/v0.2.4">release notes &amp; SHA256</a>.</p>
+  </noscript>
+</body>
+</html>

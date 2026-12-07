@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ichikaren644-art.github.io/DemilVim-site/sitemap.xml
