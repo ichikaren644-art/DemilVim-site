@@ -24,8 +24,14 @@ is tied to *your* Google account:
 
 1. Go to <https://search.google.com/search-console> → **Add property** → **URL prefix**
    → `https://ichikaren644-art.github.io/DemilVim-site/`.
-2. Choose **HTML tag** verification, copy the token.
-3. Run `sh tools/gsc-verify.sh <TOKEN>` (it edits `index.html`, commits, and pushes).
+2. Choose **HTML tag** verification, copy the full `<meta ...>` tag (use the copy button).
+3. Run one of these (the script validates the token is 43 characters):
+   ```sh
+   sh tools/gsc-verify.sh '<meta name="google-site-verification" content="..." />'
+   # or, to avoid shell quoting/wrapping:
+   cat > ~/gsc.txt        # paste the tag, Enter, Ctrl-D
+   sh tools/gsc-verify.sh < ~/gsc.txt
+   ```
 4. Wait for the Pages deploy, then click **Verify** in Search Console.
 5. Submit `https://ichikaren644-art.github.io/DemilVim-site/sitemap.xml`.
 6. Use **URL Inspection → Request Indexing** on the homepage.
