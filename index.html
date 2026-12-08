@@ -75,6 +75,68 @@
         ],
         "image": "https://ichikaren644-art.github.io/DemilVim-site/images/og-demilvim.png",
         "screenshot": "https://ichikaren644-art.github.io/DemilVim-site/images/preview.jpg"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ichikaren644-art.github.io/DemilVim-site/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is DemilVim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DemilVim is an Android port of Neovide, the GPU-accelerated Neovim GUI. It connects to a Neovim server running in Termux, so you get a real Neovim GUI on your phone rather than a terminal emulator."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need Termux to use DemilVim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. DemilVim is only the GUI. The Neovim instance it attaches to runs inside Termux at 127.0.0.1:7777. Install Termux, run the setup script once, then open DemilVim."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Android devices are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ARM64 (aarch64) devices running Android 9 (min SDK 28) or newer. There are no x86 or 32-bit ARM builds yet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is DemilVim free and open source?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. DemilVim is free to download and the source is on GitHub. It is based on Neovide 0.17.4 and the Neovim ecosystem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I install DemilVim on Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Install Termux, download the ARM64 APK from the v0.2.4 GitHub release, confirm the sideload prompt, then run the one-line Termux setup script from the install section."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is DemilVim different from Neovim in Termux?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Neovim in Termux gives you a terminal UI. DemilVim adds a native, GPU-rendered GUI on top of the same Neovim server, with touch controls, a bundled LazyVim config, and bundled Nerd Font icons."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I download the latest APK?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From the GitHub Releases page or the Download button on this site. Every release ships a SHA256SUMS file so you can verify the download."
+            }
+          }
+        ]
       }
     ]
   }
@@ -91,6 +153,7 @@
       <a href="#install">Install</a>
       <a href="#features">Features</a>
       <a href="#screenshots">Screenshots</a>
+      <a href="#faq">FAQ</a>
       <a href="https://github.com/ichikaren644-art/DemilVim" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
@@ -232,6 +295,44 @@
             <li><span class="k">Verify</span><span>SHA256SUMS provided with each release.</span></li>
             <li><span class="k">Network</span><span>The GUI connects to a local Termux Neovim server on your device.</span></li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>DemilVim questions, answered</h2>
+        <p class="section-lede">What DemilVim is, what it needs, and how it differs from running Neovim in a terminal.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>What is DemilVim?</h3>
+          <p>DemilVim is an Android port of <a href="https://github.com/neovide/neovide" target="_blank" rel="noopener">Neovide</a>, the GPU-accelerated Neovim GUI. It connects to a Neovim server running in Termux, so you get a real Neovim GUI &mdash; not a terminal emulator wrapper &mdash; on your phone.</p>
+        </div>
+        <div class="feature">
+          <h3>Do I need Termux to use DemilVim?</h3>
+          <p>Yes. DemilVim is only the GUI. The Neovim instance it attaches to runs inside <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener">Termux</a> at <span class="mono">127.0.0.1:7777</span>. Install Termux, run the setup script once, then open DemilVim.</p>
+        </div>
+        <div class="feature">
+          <h3>Which Android devices are supported?</h3>
+          <p>ARM64 (aarch64) devices running Android 9 (min SDK 28) or newer. There are no x86 or 32-bit ARM builds yet, and not every device has been tested.</p>
+        </div>
+        <div class="feature">
+          <h3>Is DemilVim free and open source?</h3>
+          <p>Yes. DemilVim is free to download and the source is on <a href="https://github.com/ichikaren644-art/DemilVim" target="_blank" rel="noopener">GitHub</a>. It is based on Neovide 0.17.4 and the Neovim ecosystem &mdash; see the repo for license details and upstream credits.</p>
+        </div>
+        <div class="feature">
+          <h3>How do I install DemilVim on Android?</h3>
+          <p>Install Termux, download the ARM64 APK from the <a href="https://github.com/ichikaren644-art/DemilVim/releases/tag/v0.2.4" target="_blank" rel="noopener">v0.2.4 release</a>, confirm the sideload prompt, then run the one-line Termux setup script in the <a href="#install">install section</a>. The app connects to your local Neovim server automatically.</p>
+        </div>
+        <div class="feature">
+          <h3>How is it different from Neovim in Termux?</h3>
+          <p>Neovim in Termux gives you a terminal UI. DemilVim adds a native, GPU-rendered GUI on top of the same Neovim server &mdash; with touch controls, a bundled LazyVim config, and bundled Nerd Font icons.</p>
+        </div>
+        <div class="feature">
+          <h3>Where can I download the latest APK?</h3>
+          <p>From the <a href="https://github.com/ichikaren644-art/DemilVim/releases" target="_blank" rel="noopener">GitHub Releases</a> page or the Download button on this site. Every release ships a <span class="mono">SHA256SUMS</span> file so you can verify the download.</p>
         </div>
       </div>
     </section>
