@@ -1,0 +1,32 @@
+name: IndexNow ping
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Submit homepage to IndexNow (Bing, Yandex, Naver, Seznam)
+        env:
+          HOST: ichikaren644-art.github.io
+          KEY: 9387d53b78795055d45102ff8c57018f
+          KEY_LOCATION: https://ichikaren644-art.github.io/DemilVim-site/9387d53b78795055d45102ff8c57018f.txt
+        run: |
+          set -euo pipefail
+          # GitHub Pages deploy can lag behind the push; wait for the key file.
+          for i in $(seq 1 30); do
+            if curl -fsS "$KEY_LOCATION" >/dev/null 2>&1; then
+              echo "Key file is live."
+              break
+            fi
+            echo "Waiting for GitHub Pages deploy... ($i/30)"
+            sleep 10
+          done
+          curl -fsS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"$HOST\",\"key\":\"$KEY\",\"keyLocation\":\"$KEY_LOCATION\",\"urlList\":[\"https://ichikaren644-art.github.io/DemilVim-site/\"]}"
+          echo "IndexNow submission sent."
