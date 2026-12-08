@@ -39,7 +39,9 @@ Bing feeds DuckDuckGo and several AI search tools.
 ### Optional: automate IndexNow on every push
 
 A workflow file is not committed because the current `gh` token lacks the `workflow`
-scope. To enable it:
+scope. The workflow is ready at `tools/indexnow.workflow.yml`; enable it with:
 
-1. `gh auth refresh -s workflow`
-2. Re-add `.github/workflows/indexnow.yml` that runs `sh tools/indexnow.sh`.
+```sh
+gh auth refresh -s workflow
+sh tools/enable-indexnow-ci.sh
+```
