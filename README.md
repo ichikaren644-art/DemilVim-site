@@ -42,12 +42,9 @@ Add the same URL at <https://www.bing.com/webmasters> and submit the same sitema
 just rely on IndexNow (run `sh tools/indexnow.sh`, or re-add the CI workflow below).
 Bing feeds DuckDuckGo and several AI search tools.
 
-### Optional: automate IndexNow on every push
+### IndexNow automation (live)
 
-A workflow file is not committed because the current `gh` token lacks the `workflow`
-scope. The workflow is ready at `tools/indexnow.workflow.yml`; enable it with:
+`.github/workflows/indexnow.yml` submits the homepage to IndexNow on every push to
+`master`. It can also be run manually from **Actions → IndexNow ping → Run workflow**.
 
-```sh
-gh auth refresh -s workflow
-sh tools/enable-indexnow-ci.sh
-```
+To submit without CI, run `sh tools/indexnow.sh`.
