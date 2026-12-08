@@ -25,14 +25,21 @@ is tied to *your* Google account:
 1. Go to <https://search.google.com/search-console> → **Add property** → **URL prefix**
    → `https://ichikaren644-art.github.io/DemilVim-site/`.
 2. Choose **HTML tag** verification, copy the token.
-3. In `index.html`, replace `PASTE_GSC_TOKEN_HERE` and uncomment the
-   `google-site-verification` meta tag.
-4. Push, then click **Verify** in Search Console.
+3. Run `sh tools/gsc-verify.sh <TOKEN>` (it edits `index.html`, commits, and pushes).
+4. Wait for the Pages deploy, then click **Verify** in Search Console.
 5. Submit `https://ichikaren644-art.github.io/DemilVim-site/sitemap.xml`.
 6. Use **URL Inspection → Request Indexing** on the homepage.
 
 ### Bing Webmaster Tools
 
 Add the same URL at <https://www.bing.com/webmasters> and submit the same sitemap, or
-just rely on IndexNow (the workflow runs automatically). Bing feeds DuckDuckGo and
-several AI search tools.
+just rely on IndexNow (run `sh tools/indexnow.sh`, or re-add the CI workflow below).
+Bing feeds DuckDuckGo and several AI search tools.
+
+### Optional: automate IndexNow on every push
+
+A workflow file is not committed because the current `gh` token lacks the `workflow`
+scope. To enable it:
+
+1. `gh auth refresh -s workflow`
+2. Re-add `.github/workflows/indexnow.yml` that runs `sh tools/indexnow.sh`.
